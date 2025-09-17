@@ -1,0 +1,208 @@
+*,
+html {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+}
+
+.a-content {
+  position: relative;
+  z-index: 2; /* Konten berada di atas layer blur */
+  background-color: #03989e;
+  color: rgb(252, 252, 252);
+  text-decoration: none;
+  text-shadow: #000000;
+  font-size: 20px;
+  width: 360px;
+  height: 240px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  border-radius: 50px;
+  box-shadow: 10px 10px 5px 0px rgba(0, 0, 0, 0.75);
+  transition: transform 0.3s ease, background-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.navbar-logo {
+  height: 100%; /* Atur agar logo menggunakan 100% dari tinggi navbar */
+  max-height: 120px; /* Tingkatkan batas maksimal tinggi logo */
+  margin-right: 20px; /* Memberikan ruang antara logo dan menu */
+  padding-left: 10px; /* Tambahkan padding ke kiri untuk estetika */
+  margin-top: 10px;
+}
+
+.a-content:hover {
+  background-color: #027a7e;
+  transform: scale(1.05);
+  box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.5);
+}
+
+.container-navbar2 {
+  background-color: rgb(23, 155, 174);
+  width: 100%;
+  height: 15vh;
+  box-shadow: 0px 6px 10px rgba(0, 0, 0, 0.3);
+  display: flex;
+  justify-content: space-between; /* Ruang antara logo dan ul */
+  align-items: center;
+  padding: 0 20px; /* Tambahkan padding di kiri dan kanan */
+}
+
+.ul-navbar2 {
+  display: flex;
+  height: 100%;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-right: 20px;
+}
+
+.li-navbar2 {
+  list-style-type: none;
+  padding: 10px 15px;
+  margin: 0;
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+}
+
+.a-navbar2:hover {
+  color: #ffd700; /* Warna teks saat di-hover */
+}
+
+.a-navbar2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 2px;
+  background-color: #ffd700;
+  transition: width 0.3s ease;
+}
+
+.a-navbar2:hover::after {
+  width: 100%; /* Garis bawah akan muncul penuh saat di-hover */
+}
+
+.a-navbar2 {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  font-weight: 800;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.container-content {
+  height: 77vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: linear-gradient(rgba(85, 85, 85, 0.4), rgba(0, 0, 0, 0.4)),
+    /* Overlay warna hitam transparan */ url(IMG_2800.JPG);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.container-content::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: inherit;
+  background-size: inherit;
+  background-position: inherit;
+  background-repeat: inherit;
+  filter: blur(2px); /* Efek blur hanya pada pseudo-element */
+  z-index: 1;
+}
+
+.a-content {
+  background-color: #03989e;
+  color: rgb(252, 252, 252);
+  text-decoration: none;
+  text-shadow: #000000;
+  font-size: 20px;
+  width: 360px;
+  height: 240px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  border-radius: 50px;
+  box-shadow: 10px 10px 5px 0px rgba(0, 0, 0, 0.75);
+}
+
+.img-content {
+  width: 120px;
+  height: 120px;
+}
+
+.container-footer {
+  height: 8vh;
+  background-color: rgba(3, 155, 160);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.h1-footer {
+  font-size: 20px;
+  color: rgb(255, 255, 255);
+}
+
+/* Media Quaries */
+
+/* Laptop */
+@media (max-width: 1366px) {
+  html {
+    font-size: 75%;
+  }
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .container-navbar {
+    height: auto; /* Sesuaikan tinggi navbar pada layar yang lebih kecil */
+    padding: 10px 0;
+  }
+
+  .ul-navbar {
+    flex-direction: column; /* Atur navigasi menjadi kolom pada layar kecil */
+  }
+
+  .li-navbar {
+    font-size: 24px;
+    padding: 10px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 450px) {
+  html {
+    font-size: 55%;
+  }
+
+  .a-content {
+    width: 280px;
+    height: 200px;
+    font-size: 18px;
+  }
+
+  .img-content {
+    width: 100px;
+    height: 100px;
+  }
+}

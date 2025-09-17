@@ -1,0 +1,246 @@
+*,
+html {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ffffff;
+  color: #333333;
+}
+
+.container-navbar2 {
+  background-color: rgb(23, 155, 174);
+  width: 100%;
+  height: 15vh;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.navbar-logo {
+  height: 100%;
+  max-height: 120px;
+  margin-right: 20px;
+  padding-left: 10px;
+  margin-top: 10px;
+}
+
+.ul-navbar2 {
+  display: flex;
+  height: 100%;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.li-navbar2 {
+  list-style-type: none;
+  padding: 10px 15px;
+  margin: 0;
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+}
+
+.a-navbar2 {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  font-weight: 800;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.a-navbar2:hover {
+  color: #ffd700;
+}
+
+.a-navbar2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 2px;
+  background-color: #ffd700;
+  transition: width 0.3s ease;
+}
+
+.a-navbar2:hover::after {
+  width: 100%;
+}
+
+.container-content2 {
+  padding: 50px;
+  margin-top: 20px;
+}
+
+.visi-misi-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.title {
+  font-size: 48px;
+  color: #03989e;
+  margin-bottom: 20px;
+}
+
+.visi-misi-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 50px;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.image-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.image-left,
+.image-right {
+  width: 200%;
+  max-width: 600px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.text-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1;
+}
+
+.visi,
+.misi {
+  margin-bottom: 20px;
+}
+
+.visi h2,
+.misi h2 {
+  color: #03989e;
+  font-size: 36px;
+}
+
+.visi p,
+.misi ol {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.container-footer {
+  height: 8vh;
+  background-color: rgba(3, 155, 160);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.h1-footer {
+  font-size: 20px;
+  color: rgb(255, 255, 255);
+}
+
+html,
+body {
+  height: 100%; /* Set tinggi penuh pada html dan body */
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+.container-content3 {
+  flex: 1; /* Mengambil ruang yang tersisa antara navbar dan footer */
+}
+
+.container-footer {
+  height: 8vh;
+  background-color: rgba(3, 155, 160);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: auto; /* Menempelkan footer ke bagian bawah halaman */
+}
+
+/* Media Queries */
+
+/* Laptop */
+@media (max-width: 1366px) {
+  .title {
+    font-size: 40px;
+  }
+
+  .visi-misi-content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .image-left,
+  .image-right {
+    max-width: 350px;
+  }
+
+  .text-container {
+    max-width: 700px;
+  }
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .visi-misi-content {
+    flex-direction: column;
+  }
+
+  .image-container {
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .image-left,
+  .image-right {
+    max-width: 300px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 450px) {
+  .title {
+    font-size: 30px;
+  }
+
+  .visi-misi-content {
+    padding: 20px;
+  }
+
+  .image-left,
+  .image-right {
+    max-width: 250px;
+  }
+
+  .text-container {
+    padding: 0;
+  }
+
+  .visi h2,
+  .misi h2 {
+    font-size: 28px;
+  }
+
+  .visi p,
+  .misi ol {
+    font-size: 16px;
+  }
+}

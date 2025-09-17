@@ -1,0 +1,222 @@
+/* Reset */
+*,
+html {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* General Body Styling */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ffffff;
+  color: #333333;
+}
+
+/* Navbar Styling */
+.container-navbar2 {
+  background-color: rgb(23, 155, 174);
+  width: 100%;
+  height: 15vh;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.navbar-logo {
+  height: 100%;
+  max-height: 120px;
+  margin-right: 20px;
+  padding-left: 10px;
+}
+
+.ul-navbar2 {
+  display: flex;
+  height: 100%;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.li-navbar2 {
+  list-style-type: none;
+  padding: 10px 15px;
+  margin: 0;
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+}
+
+.a-navbar2 {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  font-weight: 800;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.a-navbar2:hover {
+  color: #ffd700;
+}
+
+.a-navbar2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 2px;
+  background-color: #ffd700;
+  transition: width 0.3s ease;
+}
+
+.a-navbar2:hover::after {
+  width: 100%;
+}
+
+/* Main Content Styling */
+.main-content {
+  display: flex;
+  justify-content: space-between;
+  padding: 50px;
+  background-color: #e0f7f9;
+}
+
+/* Phone Display Styling */
+.phone-display img {
+  width: 300px;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Contact Section Styling */
+.contact-section {
+  flex: 1;
+  margin-left: 40px;
+}
+
+.contact-section h2 {
+  font-size: 36px;
+  color: #03989e;
+}
+
+.contact-section p {
+  margin-top: 10px;
+  font-size: 18px;
+  color: #666;
+}
+
+.read-more-btn {
+  background-color: #03989e;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.read-more-btn:hover {
+  background-color: #027b7c;
+}
+
+.contact-info {
+  margin-top: 30px;
+}
+
+.contact-details,
+.social-media,
+.phone-number {
+  margin-bottom: 20px;
+}
+
+.contact-details h3,
+.social-media h3,
+.phone-number h3 {
+  font-size: 20px;
+  color: #03989e;
+}
+
+.contact-details p,
+.social-media p,
+.phone-number p {
+  font-size: 16px;
+  color: #333;
+}
+
+.container-footer {
+  height: 8vh;
+  background-color: rgba(3, 155, 160);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.h1-footer {
+  font-size: 20px;
+  color: rgb(255, 255, 255);
+}
+
+/* Media Queries */
+
+/* Tablet */
+@media (max-width: 768px) {
+  .main-content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .phone-display img {
+    width: 80%;
+    margin-bottom: 20px;
+  }
+
+  .contact-section {
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .contact-section h2 {
+    font-size: 30px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 450px) {
+  .main-content {
+    padding: 20px;
+  }
+
+  .phone-display img {
+    width: 100%;
+  }
+
+  .contact-section {
+    margin-left: 0;
+  }
+
+  .contact-section h2 {
+    font-size: 24px;
+  }
+
+  .contact-section p {
+    font-size: 16px;
+  }
+
+  .read-more-btn {
+    padding: 8px 16px;
+  }
+
+  .contact-details h3,
+  .social-media h3,
+  .phone-number h3 {
+    font-size: 18px;
+  }
+
+  .contact-details p,
+  .social-media p,
+  .phone-number p {
+    font-size: 14px;
+  }
+}

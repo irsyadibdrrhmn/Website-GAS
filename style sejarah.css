@@ -1,0 +1,206 @@
+*,
+html {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ffffff;
+  color: #333333;
+}
+
+.container-navbar2 {
+  background-color: rgb(23, 155, 174);
+  width: 100%;
+  height: 15vh;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px; /* Tambahkan padding di kiri dan kanan */
+}
+
+.navbar-logo {
+  height: 100%; /* Atur agar logo menggunakan 100% dari tinggi navbar */
+  max-height: 120px; /* Tingkatkan batas maksimal tinggi logo */
+  margin-right: 20px; /* Memberikan ruang antara logo dan menu */
+  padding-left: 10px; /* Tambahkan padding ke kiri untuk estetika */
+  margin-top: 10px;
+}
+
+.ul-navbar2 {
+  display: flex;
+  height: 100%;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.li-navbar2 {
+  list-style-type: none;
+  padding: 10px 15px;
+  margin: 0;
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+}
+
+.a-navbar2 {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  font-weight: 800;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.a-navbar2:hover {
+  color: #ffd700; /* Warna teks saat di-hover */
+}
+
+.a-navbar2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 2px;
+  background-color: #ffd700;
+  transition: width 0.3s ease;
+}
+
+.a-navbar2:hover::after {
+  width: 100%; /* Garis bawah akan muncul penuh saat di-hover */
+}
+
+.container-content3 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.image-section {
+  display: flex;
+  justify-content: space-between; /* Jarak antara gambar */
+  gap: 20px; /* Jarak antar gambar */
+}
+
+.image-left,
+.image-right {
+  width: 50%;
+  max-width: 300px; /* Ukuran maksimum gambar */
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.text-section {
+  flex: 1;
+  padding-left: 20px;
+}
+
+.title {
+  font-size: 48px;
+  color: #03989e;
+  margin-bottom: 20px;
+}
+
+.description {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-top: 20px;
+}
+
+.container-footer {
+  height: 8vh;
+  background-color: rgba(3, 155, 160);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.h1-footer {
+  font-size: 20px;
+  color: rgb(255, 255, 255);
+}
+
+html,
+body {
+  height: 100%; /* Set tinggi penuh pada html dan body */
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+.container-content3 {
+  flex: 1; /* Mengambil ruang yang tersisa antara navbar dan footer */
+}
+
+.container-footer {
+  height: 8vh;
+  background-color: rgba(3, 155, 160);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: auto; /* Menempelkan footer ke bagian bawah halaman */
+}
+
+/* Media Queries */
+
+/* Laptop */
+@media (max-width: 1366px) {
+  html {
+    font-size: 75%;
+  }
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .container-content3 {
+    flex-direction: column; /* Susun vertikal di layar tablet */
+  }
+
+  .text-section,
+  .image-section {
+    padding: 20px;
+  }
+
+  .image-section img {
+    max-width: 80%; /* Sesuaikan ukuran gambar pada layar tablet */
+  }
+}
+
+/* Mobile */
+@media (max-width: 450px) {
+  html {
+    font-size: 55%;
+  }
+
+  .ul-navbar2 {
+    flex-direction: column; /* Susun navbar secara vertikal di layar kecil */
+  }
+
+  .li-navbar2 {
+    font-size: 20px;
+  }
+
+  .container-content3 {
+    padding: 20px;
+  }
+
+  .title {
+    font-size: 36px;
+  }
+
+  .description {
+    font-size: 16px;
+  }
+
+  .image-section img {
+    max-width: 90%; /* Sesuaikan ukuran gambar pada layar kecil */
+  }
+}

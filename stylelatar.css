@@ -1,0 +1,175 @@
+*,
+html {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ffffff;
+  color: #333333;
+  height: 100%; /* Set tinggi penuh pada html dan body */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navbar Styling */
+.container-navbar2 {
+  background-color: rgb(23, 155, 174);
+  width: 100%;
+  height: 15vh;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.navbar-logo {
+  height: 100%;
+  max-height: 120px;
+  margin-right: 20px;
+  padding-left: 10px;
+}
+
+.ul-navbar2 {
+  display: flex;
+  height: 100%;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.li-navbar2 {
+  list-style-type: none;
+  padding: 10px 15px;
+  margin: 0;
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+}
+
+.a-navbar2 {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  font-weight: 800;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.a-navbar2:hover {
+  color: #ffd700;
+}
+
+.a-navbar2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 2px;
+  background-color: #ffd700;
+  transition: width 0.3s ease;
+}
+
+.a-navbar2:hover::after {
+  width: 100%;
+}
+
+/* Content Section Styling */
+.content-section {
+  position: relative;
+  background-image: url("foto\ latar\ belakang.png"); /* Sesuaikan dengan nama file gambar */
+  background-size: cover; /* Gambar menutupi seluruh background */
+  background-position: center;
+  padding: 50px 20px;
+  min-height: 80vh; /* Tinggi minimum 100% dari viewport */
+  display: flex; /* Menggunakan flexbox */
+  justify-content: center; /* Menyelaraskan secara horizontal */
+  align-items: center; /* Menyelaraskan secara vertikal */
+}
+
+.content-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(
+    48,
+    48,
+    48,
+    0.5
+  ); /* Overlay gelap untuk fokus pada teks */
+  z-index: 1;
+}
+
+.content-text {
+  position: relative;
+  background-color: rgba(68, 136, 161, 0.951); /* Menambah transparansi */
+  color: white;
+  padding: 30px;
+  max-width: 800px;
+  margin: 50px auto;
+  border-radius: 10px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.5); /* Shadow lebih tebal untuk fokus */
+  z-index: 2; /* Agar berada di atas overlay */
+}
+
+.content-text h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.content-text p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* Pastikan footer tetap di bawah */
+.container-footer {
+  height: 8vh;
+  background-color: rgba(3, 155, 160);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: auto; /* Menempelkan footer ke bagian bawah halaman */
+}
+
+.h1-footer {
+  font-size: 20px;
+  color: rgb(255, 255, 255);
+}
+
+/* Media Queries */
+
+/* Tablet */
+@media (max-width: 768px) {
+  .content-text {
+    padding: 20px;
+  }
+
+  .content-text h2 {
+    font-size: 24px;
+  }
+
+  .content-text p {
+    font-size: 16px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 450px) {
+  .content-text {
+    padding: 15px;
+  }
+
+  .content-text h2 {
+    font-size: 20px;
+  }
+
+  .content-text p {
+    font-size: 14px;
+  }
+}
